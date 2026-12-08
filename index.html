@@ -784,7 +784,7 @@
     });
     // thin dark rim behind the whole frame
     f.border.geometry.dispose();
-    f.border.geometry = new THREE.BoxGeometry(w + 2 * t + 0.06, h + 2 * t + 0.06, 0.08);
+    f.border.geometry = new THREE.BoxGeometry(w + 2 * t - 0.02, h + 2 * t - 0.02, 0.08);
     f.placard.position.y = -(h / 2) - t - 0.2;
   }
 
